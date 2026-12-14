@@ -8,7 +8,7 @@ namespace gear
         public:
             enum EUIHeapID_ : int32_t 
             {
-                Invalid,
+                Invalid = -1,
                 TYPE_00,
                 TYPE_01,
                 TYPE_02,
