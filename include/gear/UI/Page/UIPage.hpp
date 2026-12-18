@@ -29,7 +29,7 @@ namespace gear
             enum class DialogState : uint32_t
             {
                 DIALOG_OPEN = 100,
-                DIALOG_POLL = 101,
+                DIALOG_RUN = 101,
                 DIALOG_DONE = 999
             };
 

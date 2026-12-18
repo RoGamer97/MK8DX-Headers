@@ -12,7 +12,10 @@ namespace gear
     public:
         enum EventType : int32_t
         {
+            CursorMoveStart = 0,
+            CursorMoveEnd = 1,
             Decided = 2
+            
         };
 
         UIControl* mControl; // 0x00

@@ -8,7 +8,7 @@ namespace ui
         public:
             enum ECup_ : int32_t
             {
-                Invalid,
+                Invalid = -1,
                 Mushroom,
                 Flower,
                 Star,
